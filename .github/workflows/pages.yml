@@ -1,3 +1,4 @@
+# Trigger a clean Pages run; do not rerun a run that already contains duplicate artifacts.
 name: Deploy HustleHub Kenya to GitHub Pages
 
 on:
